@@ -1,0 +1,8 @@
+"model","parameter","value"
+"Exponential","rate",0.00128683567108486
+"Weibull","k",1.7207972608085
+"Weibull","a",606.527558004273
+"Log-normal","mu",6.22601506855769
+"Log-normal","sigma",0.908914039430132
+"Log-logistic","k",2.05639737680883
+"Log-logistic","a",489.253265672808

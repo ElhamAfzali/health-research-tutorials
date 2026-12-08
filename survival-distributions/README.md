@@ -66,4 +66,4 @@ The check compares keyed rows, with tight tolerances for analytic functions and 
 
 The recorded runs used R 4.5.2 with survival 3.8-6 and flexsurv 2.3.2, and Python 3.12.4 with lifelines 0.30.3, NumPy 2.5.5, SciPy 1.18.1, pandas 2.3.3 and Matplotlib 3.11.2. The dependency file gives compatible version ranges.
 
-The PDF uses Source Serif 4 and Source Sans 3. The accompanying [font licenses](third-party-licenses/) give the terms for these typefaces.
+The PDF uses STIX General for text and figures, STIX for equations, and DejaVu Sans Mono for code. [Font licenses](third-party-licenses/)
